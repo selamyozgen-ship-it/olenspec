@@ -1,0 +1,5 @@
+# Sistemin çalışacağı dünya (çekim dünyası). Multiverse'teki dünya adıyla aynı olmalı.
+world-name: world
+
+# Sistem açık mı? /olenspec komutu bunu otomatik değiştirir.
+enabled: true

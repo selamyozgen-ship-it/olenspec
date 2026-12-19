@@ -1,0 +1,23 @@
+name: OlenSpec
+version: 1.0.0
+main: me.olenspec.OlenSpec
+api-version: '1.20'
+description: Ölünce seyirci moduna alan, /izle ile ölüm noktasını izleten sistem.
+softdepend: [Multiverse-Core]
+commands:
+  olenspec:
+    description: Ölen oyuncuyu seyirci yapan sistemi açar veya kapatır.
+    usage: /olenspec [ac|kapat|reload]
+    permission: olenspec.admin
+  dil:
+    description: Mesaj dilini seçer.
+    usage: /dil <tr/en>
+    aliases: [lang, language]
+  izle:
+    description: Ölüm noktana ışınlanıp izlemeni sağlar.
+    usage: /izle
+    aliases: [replay]
+permissions:
+  olenspec.admin:
+    description: /olenspec komutunu kullanma izni
+    default: op
