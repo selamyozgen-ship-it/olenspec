@@ -105,7 +105,7 @@ public class OlenSpec extends JavaPlugin implements Listener, CommandExecutor {
 
         Player victim = e.getEntity();
         // Sadece çekim dünyasında çalışır
-        if (!victim.getWorld().getName().equals(worldName)) return;
+        if (!victim.getWorld().getName().startsWith(worldName)) return;
 
         UUID id = victim.getUniqueId();
         data.set("death." + id, victim.getLocation());
